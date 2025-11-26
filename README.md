@@ -1,4 +1,5 @@
 W to the i to the p
+this is outdated 1 million im sry
 
 [info](https://bundlrs.cc/oshama)  
 [Webサイト(wip)](https://oshamascramble.github.io/)  
